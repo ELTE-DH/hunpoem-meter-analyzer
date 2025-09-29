@@ -16,7 +16,7 @@ This software is licensed under the [CC BY-NC](https://creativecommons.org/licen
 
 Anonymized for peer review
 
-# Acknowledgements
+## Acknowledgements
 
 The authors acknowledge the support of the National Laboratory for Digital
 Heritage. Project no. 2022-2.1.1-NL-2022-00009 has been implemented with the
