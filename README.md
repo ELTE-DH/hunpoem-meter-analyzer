@@ -10,11 +10,17 @@ The file evaluation\_based\_on\_Szepes\_Szerdahelyi.tsv contains evaluation data
 
 ## Licence:
 
+If you use this program, please cite one of the following papers:
+
+Horváth, Péter 2026. Detecting Rhyme and Meter in Hungarian Poetry: From Algorithms to Web Tools and Research. Journal of Computational Literary Studies 5: 1-20. https://doi.org/10.48694/jcls.4315
+
+Horváth Péter 2021. Két eljárás magyar nyelvű versek metrumának gépi felismertetéséhez. Digitális Bölcsészet 4: 79-103. https://doi.org/10.31400/dh-hun.2021.4.2361
+
 This software is licensed under the [CC BY-NC](https://creativecommons.org/licenses/by-nc/4.0/) license.
 
 ## Creator:
 
-Anonymized for peer review
+[Péter Horváth](https://github.com/horvathpeti99)
 
 ## Acknowledgements
 
